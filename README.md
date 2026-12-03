@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=header&text=YongRok%20Oh&fontSize=60&fontAlign=75)
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=header&text=Yongrok%20Oh&fontSize=60&fontAlign=75)
 
 <a href="https://solved.ac/ohyr96" target="_blank"><img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=ohyr96" width="50%" />
 
